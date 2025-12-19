@@ -1,0 +1,15 @@
+# Maven
+/target/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Test outputs
+/test-output/
+/allure-results/
+/screenshots/
+
+# Logs
+*.log
